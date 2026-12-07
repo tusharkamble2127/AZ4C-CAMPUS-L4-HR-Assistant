@@ -117,7 +117,7 @@ repository link and the video link before the deadline.
 ### How to run
 
 ```powershell
-python data/generate.py --me tusharkamble2127@gmail.com
+python data/generate.py --me tusharkamble217@gmail.com
 pip install -r requirements.txt
 python -m pytest -v
 ```
